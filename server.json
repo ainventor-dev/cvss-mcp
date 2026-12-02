@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.ainventor/cvss",
+  "title": "AInventor CVSS",
+  "description": "CVSS 3.1/4.0 scoring, CVE→EPSS/KEV lookup, CWE lookup",
+  "version": "1.1.0",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.ainventor.dev/mcp" }
+  ]
+}
