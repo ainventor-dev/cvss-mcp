@@ -1,0 +1,9 @@
+{
+  "name": "cvss-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": { "cvss-mcp": "./server.mjs" },
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test_server.mjs" },
+  "license": "MIT"
+}
